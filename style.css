@@ -1,0 +1,278 @@
+/* Pour mettre texte sur image et occuper l'espace*/
+body {
+    background-image:URL("images/photo.jpg"), ULR("images/sem.jpg");
+    background-color: #cccccca9;
+    font-family: Arial, sans-serif;
+    background-repeat: no-repeat;
+    justify-content: center;
+    align-items: center;
+    position: absolute;
+    background-size: cover;
+    border-radius: 30px;
+}
+
+
+.phi{
+    background-image:URL("images/photo.jpg");
+}
+
+/* separer le logo des liens*/
+header {
+    display: flex;
+    justify-content: space-between;
+    color: white;
+
+}
+body .phoo{
+    background-image:ULR("images/photo.jpg");
+    background-repeat: no-repeat;
+    position:absolute;
+}
+
+/* pas de soulignement de lien*/
+a {
+    text-decoration: none;
+    color: white;
+
+
+}
+
+a:hover {
+    text-decoration: none;
+    color: red;
+    padding: 1em;
+}
+
+a:visited {
+    text-decoration: none;
+}
+
+a:active {
+    text-decoration: none;
+}
+
+.A {
+    font-size: 45px;
+    background-color: rgb(0, 255, 200);
+    border-radius: 50px;
+}
+
+.B {
+    font-size: 45px;
+    background-color: rgb(0, 255, 191);
+    border-radius: 50px;
+}
+
+.C {
+    font-size: 45px;
+    background-color: rgb(0, 255, 208);
+    border-radius: 50px;
+}
+
+.D {
+    font-size: 45px;
+    background-color: rgb(0, 255, 191);
+    border-radius: 50px;
+}
+
+/*centrer taille du titre et ajouter une couleur*/
+h1 {
+    color: white;
+    justify-content: center;
+    font-size: 70px;
+}
+
+.navi {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.button:hover {
+    font-size: 50px;
+    color: red;
+    background-color: rgb(69, 143, 132);
+    border-radius: 60px;
+    align-items: center;
+    padding: 1em;
+
+}
+
+.photo {
+    width: 140px;
+    margin: 0;
+    padding: 0px;
+    border: 5px solid rgb(22, 48, 32);
+    ;
+    border-radius: 8px;
+    background: rgb(22, 48, 32);
+}
+
+.photo .img {
+    height: 120px;
+    border-radius: 60px;
+    background: linear-gradient(135deg, #f59e0b, #ef4444);
+}
+
+.photo figcaption {
+    margin-top: 6px;
+    font-size: 0.875rem;
+    color: #64748b;
+    text-align: left;
+}
+
+.fig {
+    display: grid;
+    gap: 15px;
+    grid-template-columns: repeat(2, 1fr);
+    border-radius: 200px;
+
+}
+
+.page-menu h1 {
+    font-size: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.page-menu p {
+    color: black;
+    font-size: 18px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+
+}
+
+.retour {
+    font-size: 40px;
+    background-color: rgb(69, 143, 132);
+    border-radius: 30px;
+    margin-bottom: 500px;
+}
+
+.page-planche_semis p {
+    color: black;
+    font-size: 18px;
+    display: flex;
+    align-items: left;
+    justify-content: left;
+}
+
+.page-planche_semis li {
+    color: black;
+}
+
+.pic {
+    display: row;
+    display: grid;
+    margin: 0px;
+}
+
+
+.f p {
+    margin-top: 6px;
+    font-size: 24px;
+    color: black;
+    text-align: under;
+}
+
+.f img {
+    display: row;
+    justify-content: space-between;
+    width: 600px;
+    font-size: 18px;
+    height: 250px;
+    grid-template-columns: repeat(2, 1fr);
+
+
+}
+
+
+
+.fig p {
+    margin-top: 6px;
+    font-size: 24px;
+    color: black;
+    text-align: left;
+
+}
+
+.fig {
+    display: grid;
+    gap: 2px;
+    grid-template-columns: repeat(2, 1fr);
+    border-radius: 200px;
+
+
+}
+
+.fig figcaption {
+    margin-top: 6px;
+    font-size: 0.875rem;
+    color: #64748b;
+    text-align: left;
+}
+
+.menu-choix_site p {
+    border: 1px solid black;
+    padding: 10px;
+
+}
+
+
+
+.k {
+    display: grid;
+    justify-content: space-between;
+    grid-template-columns: repeat(2, 1fr);
+}
+
+.g {
+    display: grid;
+    justify-content: space-between;
+    grid-template-columns: repeat(2, 1fr);
+    
+
+}
+.gra {
+    display: grid;
+    justify-content: space-between;
+    grid-template-columns: repeat(2, 1fr);
+    
+
+}
+.fo{
+     display: grid;
+    justify-content: space-between;
+    grid-template-columns: repeat(2, 1fr);
+}
+/*
+.alert {
+
+}
+.alert-error {
+    color:red;
+}
+.alert-succes{
+color:green;
+}
+#menu {
+    display:none;
+}
+#menu.ouvert {
+    display: block;
+} */
+body[data-taille="-1"] {
+  font-size: 0.9rem;
+}
+
+body[data-taille="1"] {
+  font-size: 1.15rem;
+}
+
+body[data-taille="2"] {
+  font-size: 1.3rem;
+}
